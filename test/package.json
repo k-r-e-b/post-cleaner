@@ -1,7 +1,7 @@
 {
   "name": "post-cleaner-tests",
   "private": true,
-  "version": "0.5.0",
+  "version": "0.5.1",
   "type": "module",
   "scripts": {
     "test": "node content.test.mjs"

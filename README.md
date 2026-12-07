@@ -8,6 +8,18 @@ dependencies, small enough to read in full before you run it.
 
 Not affiliated with or endorsed by X.
 
+<p>
+  <img src="docs/screenshots/running.png" width="300" alt="Popup during a session: a countdown of 12 seconds until the next delete, 37 of 142 done, Stop button">
+  &nbsp;
+  <img src="docs/screenshots/log.png" width="300" alt="Popup on a break with 2:30 left, and the log of deleted posts open">
+</p>
+
+<details>
+<summary>Settings</summary>
+<br>
+<img src="docs/screenshots/settings.png" width="300" alt="Settings: dry run, undo reposts, a date filter, and min–max ranges for every timing value">
+</details>
+
 > **Know the risk.** X's automation rules prohibit scripting the website and say it
 > may lead to permanent suspension. The pacing here makes the activity look less
 > mechanical; it does not make it allowed. The safety limits are conservative

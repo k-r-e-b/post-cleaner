@@ -145,7 +145,14 @@ function renderCountdown() {
   if (!active) return;
   const left = (p.waitUntil || 0) - Date.now();
   if (left > 0) {
-    el.textContent = p.waitReason === 'break' ? `On a break, ${fmtRemaining(left)} left` : `Next delete in ${fmtRemaining(left)}`;
+    // The time large on its own line, what it is counting down to small beneath.
+    const big = document.createElement('span');
+    big.className = 'big';
+    big.textContent = fmtRemaining(left);
+    const caption = document.createElement('span');
+    caption.className = 'caption';
+    caption.textContent = p.waitReason === 'break' ? 'left of this break' : 'until the next delete';
+    el.replaceChildren(big, caption);
     el.className = `countdown ${p.waitReason === 'break' ? 'break' : ''}`;
   } else {
     el.textContent = 'Working on the next post…';

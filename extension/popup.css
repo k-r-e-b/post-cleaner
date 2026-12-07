@@ -57,13 +57,16 @@ h1.label { font-weight: 700; }
   padding: 19px;
 }
 .card-head { display: flex; justify-content: space-between; }
-.countdown {
-  margin: 8px 0 6px;
-  font-size: 34px;
+.countdown { margin: 12px 0 4px; }
+.countdown .big {
+  display: block;
+  font-size: 46px;
   line-height: 1;
-  letter-spacing: 0.44px;
+  letter-spacing: 0.6px;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
+.countdown .caption { display: block; margin-top: 6px; }
 .countdown.working { font-size: 18px; line-height: 1.4; }
 .card .muted { margin-top: 8px; }
 
@@ -132,9 +135,10 @@ input:hover { border-color: var(--ink); }
 
 .range { padding: 12px 0; border-top: 1px solid var(--hairline); }
 .range:first-child { margin-top: 8px; }
-.range-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 8px; }
-.range-head > span:last-child { white-space: nowrap; }
-.range input { width: 64px; }
+/* Label on its own line, then the two numbers: the same shape for every setting */
+.range-head > span { display: block; }
+.range-head > span:last-child { margin-top: 6px; white-space: nowrap; }
+.range input { width: 80px; }
 .range .hint { margin-top: 4px; font-size: 11px; letter-spacing: 0.55px; color: var(--muted); }
 
 pre {
