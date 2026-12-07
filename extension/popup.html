@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Post Cleaner</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1 class="label">Post Cleaner</h1>
+    <p id="page-status" class="status">Checking the page…</p>
+  </header>
+
+  <section id="progress" class="card">
+    <div class="card-head"><span id="state" class="label">Idle</span> <span id="session" class="label"></span></div>
+    <div id="countdown" class="countdown" hidden></div>
+    <div class="muted small">All time: <span id="totals">0 deleted, 0 reposts undone</span></div>
+    <p id="error" class="error" hidden></p>
+  </section>
+
+  <div class="buttons">
+    <button id="start" class="primary">Start session</button>
+    <button id="stop">Stop</button>
+  </div>
+
+  <details>
+    <summary class="label">Settings</summary>
+    <label class="check"><input type="checkbox" id="dryRun"> Dry run (only highlight what would be deleted)</label>
+    <label class="check"><input type="checkbox" id="includeReposts"> Also undo reposts</label>
+    <label class="row">Only posts before
+      <input type="date" id="beforeDate">
+    </label>
+    <p class="muted small">Leave the date empty to delete everything.</p>
+
+    <div id="ranges"></div>
+    <p class="muted small">
+      The limits are conservative guesses at human-looking behaviour. X does not
+      publish its detection thresholds, and this is still automation its rules prohibit.
+    </p>
+    <div class="buttons">
+      <button id="save">Save settings</button>
+      <button id="reset">Reset to defaults</button>
+    </div>
+    <ul id="settings-errors" class="error small"></ul>
+  </details>
+
+  <details>
+    <summary class="label">Log</summary>
+    <pre id="log"></pre>
+    <button id="clear-log">Clear log</button>
+  </details>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

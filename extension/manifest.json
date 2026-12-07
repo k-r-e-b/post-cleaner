@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Post Cleaner (personal)",
+  "version": "0.5.0",
+  "description": "Deletes your own posts and reposts on x.com at a slow, randomised, human-like pace. No network calls of its own.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Post Cleaner"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["config.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
