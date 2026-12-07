@@ -113,10 +113,16 @@ test/content.test.mjs   Tests content.js on a fake X page.
 
 ### Tests
 
-`npm install` once, then `npm test`. It runs `content.js` against a fake X page
-(jsdom): dry run, date filter, reposts, session cap, stopping on X errors, slow
-background tabs, and the settings limits. Only the tests use npm; the extension
-itself has no dependencies.
+```
+cd test
+npm install
+npm test
+```
+
+It runs `content.js` against a fake X page (jsdom): dry run, date filter,
+reposts, session cap, stopping on X errors, slow background tabs, and the
+settings limits. npm is only used here, for jsdom; the extension itself has no
+dependencies.
 
 ### Debugging
 
